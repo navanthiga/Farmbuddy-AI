@@ -1,0 +1,204 @@
+/* ===========================
+   🌾 App.css – Global Layout
+   =========================== */
+
+#app {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  /* overflow: hidden; */
+  font-family: "Poppins", sans-serif;
+
+}
+
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+#bigcon {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+/* Forgot password & signup links */
+/* Remove the absolute positioning for #forgetmain */
+#forgotpassword {
+  text-align: right;
+  margin-right: 12%;
+  margin-top: -5px;
+  margin-bottom: 10px;
+  color: #2e7d32;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+#forgotpassword:hover {
+  color: #66bb6a;
+  text-decoration: underline;
+}
+
+/* Update signup section styling */
+#signup {
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+#signupmain {
+  background: none;
+  border: none;
+  color: #2e7d32;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-size: 0.9rem;
+}
+
+#signupmain:hover {
+  color: #3fa75b;
+  text-decoration: underline;
+}
+
+/* Signin link on signup page */
+#signinmain {
+  background: none;
+  border: none;
+  color: #2e8b57;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+#signinmain:hover {
+  color: #3fa75b;
+  text-decoration: underline;
+}
+
+body, html {
+    overflow-y: auto !important;
+    height: auto !important;
+}
+/* ===========================
+   🌾 Portal Selection Styles
+   =========================== */
+
+#portal-selection {
+  background: rgba(232, 255, 232, 0.9); /* soft light green tint - same as login */
+  padding: 25px;
+  position: absolute;
+  left: 5%; /* same position as login */
+  top: 20%;
+  border-radius: 20px;
+  box-shadow: 0px 8px 25px rgba(0, 100, 0, 0.15);
+  width: 85%;
+  max-width: 240px;
+  text-align: center;
+  border: 2px solid rgba(153, 204, 153, 0.6);
+  
+  /* Same fade-in animation */
+  animation: fadeInFromBlack 2.2s ease-in-out forwards;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+/* Hover effect - same as login container */
+#portal-selection:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 12px 30px rgba(0, 100, 0, 0.25);
+}
+
+/* Portal heading */
+#portal-selection h2 {
+  color: #1b5e20;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-family: 'Lucida Sans', sans-serif;
+}
+
+/* Portal buttons container */
+.portal-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+/* Portal buttons - styled like login/signup buttons */
+.portal-btn {
+  display: block;
+  margin: 8px auto;
+  padding: 10px;
+  width: 85%;
+  background: #2e7d32; /* natural green - same as login button */
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 15px;
+  font-family: 'Lucida Sans', sans-serif;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  font-weight: 500;
+}
+
+/* Hover effect - same as login button */
+.portal-btn:hover {
+  background: #43a047; /* lighter hover tone */
+  transform: scale(1.05);
+}
+
+/* Active/click effect */
+.portal-btn:active {
+  transform: scale(0.98);
+}
+
+/* Optional: Different colors for farmer vs buyer */
+.farmer-btn {
+  background: #2e7d32; /* green for farmer */
+}
+
+.farmer-btn:hover {
+  background: #43a047;
+}
+
+.buyer-btn {
+  background: #2e7d32; /* keep same green or use different color */
+}
+
+.buyer-btn:hover {
+  background: #43a047;
+}
+
+
+
+/* Responsive adjustments */
+@media (max-width: 500px) {
+  #portal-selection {
+    max-width: 200px;
+    padding: 20px;
+  }
+
+  #portal-selection h2 {
+    font-size: 1.3rem;
+  }
+
+  .portal-btn {
+    font-size: 14px;
+    padding: 9px;
+  }
+}

@@ -1,0 +1,237 @@
+.biogas-container {
+  min-height: 100vh;
+  background-color: #f0fdf4;
+  color: #1f2937;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 16px;
+}
+
+.biogas-card {
+  max-width: 1024px;
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.biogas-title {
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  color: #15803d;
+  margin-bottom: 32px;
+}
+
+.biogas-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .biogas-form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.biogas-form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.biogas-label {
+  display: block;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #166534;
+}
+
+.biogas-select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #1f2937;
+  background-color: white;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.biogas-select:focus {
+  outline: none;
+  border-color: #4ade80;
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.2);
+}
+
+.biogas-select:hover {
+  border-color: #4ade80;
+}
+
+.biogas-button-wrapper {
+  margin-top: 24px;
+}
+
+.biogas-search-button {
+  width: 100%;
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+  color: white;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.3);
+}
+
+.biogas-search-button:hover {
+  background: linear-gradient(135deg, #15803d 0%, #166534 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(22, 163, 74, 0.4);
+}
+
+.biogas-search-button:active {
+  transform: translateY(0);
+}
+
+.biogas-loading {
+  color: #6b7280;
+  margin-top: 24px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.biogas-error {
+  color: #dc2626;
+  margin-top: 24px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px;
+  background-color: #fee2e2;
+  border-radius: 8px;
+  border: 1px solid #fca5a5;
+}
+
+.biogas-results {
+  margin-top: 40px;
+}
+
+.biogas-results-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #15803d;
+  margin-bottom: 16px;
+}
+
+.biogas-table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.biogas-table {
+  min-width: 100%;
+  background-color: white;
+  border-collapse: collapse;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.biogas-table-header {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+  color: white;
+}
+
+.biogas-table-th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.biogas-table-row {
+  border-top: 1px solid #e5e7eb;
+  transition: background-color 0.2s ease;
+}
+
+.biogas-table-row:hover {
+  background-color: #f0fdf4;
+}
+
+.biogas-table-td {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .biogas-container {
+    padding: 20px 12px;
+  }
+
+  .biogas-card {
+    padding: 24px 16px;
+  }
+
+  .biogas-title {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+
+  .biogas-label {
+    font-size: 16px;
+  }
+
+  .biogas-select {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .biogas-search-button {
+    font-size: 16px;
+    padding: 12px 20px;
+  }
+
+  .biogas-results-title {
+    font-size: 20px;
+  }
+
+  .biogas-table-th,
+  .biogas-table-td {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .biogas-title {
+    font-size: 20px;
+  }
+
+  .biogas-card {
+    padding: 20px 12px;
+  }
+
+  .biogas-table-th,
+  .biogas-table-td {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .biogas-results-title {
+    font-size: 18px;
+  }
+}
